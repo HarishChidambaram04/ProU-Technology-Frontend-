@@ -1,0 +1,76 @@
+[
+    {
+      "id": 1,
+      "name": "Harish",
+      "role": "Frontend Developer",
+      "department": "Engineering",
+      "email": "harish@company.com",
+      "image": "/images/employees/harish.png"
+    },
+    {
+      "id": 2,
+      "name": "Varun",
+      "role": "Backend Developer",
+      "department": "Engineering",
+      "email": "varun@company.com",
+      "image": "https://randomuser.me/api/portraits/men/32.jpg"
+    },
+    {
+      "id": 3,
+      "name": "Rajesh Singh",
+      "role": "DevOps Engineer",
+      "department": "Engineering",
+      "email": "rajesh@company.com",
+      "image": "https://randomuser.me/api/portraits/men/46.jpg"
+    },
+    {
+      "id": 4,
+      "name": "Sanjay ",
+      "role": "QA Engineer",
+      "department": "Engineering",
+      "email": "sanjay@company.com",
+      "image": "https://randomuser.me/api/portraits/men/75.jpg"
+    },
+    {
+      "id": 5,
+      "name": "Kavya",
+      "role": "Marketing Manager",
+      "department": "Marketing",
+      "email": "kavya@company.com",
+      "image": "https://randomuser.me/api/portraits/women/90.jpg"
+    },
+    {
+      "id": 6,
+      "name": "Priya Sharma",
+      "role": "UI/UX Designer",
+      "department": "Design",
+      "email": "priya@company.com",
+      "image": "https://randomuser.me/api/portraits/women/44.jpg"
+    },
+    {
+      "id": 7,
+      "name": "Irfan",
+      "role": "Support Engineer",
+      "department": "HR",
+      "email": "irfan@company.com",
+      "image": "https://randomuser.me/api/portraits/men/45.jpg"
+    },
+    {
+      "id": 8,
+      "name": "Kiran",
+      "role": "Cloud Architect",
+      "department": "Engineering",
+      "email": "kiran@company.com",
+      "image": "https://randomuser.me/api/portraits/men/45.jpg"
+    },
+    {
+      "id": 9,
+      "name": "Divya Menon",
+      "role": "Business Analyst",
+      "department": "Marketing",
+      "email": "divya@company.com",
+      "image": "https://randomuser.me/api/portraits/women/39.jpg"
+    }    
+
+  ]
+  

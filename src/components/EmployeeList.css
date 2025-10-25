@@ -1,0 +1,50 @@
+.employee-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  row-gap: 48px;   
+  column-gap: 36px; 
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 30px 50px 30px;
+  box-sizing: border-box;
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  overflow-y: auto;
+  overflow-x: hidden; 
+  max-height: 80vh;
+}
+
+.employee-list::-webkit-scrollbar {
+  width: 10px;
+}
+
+.employee-list::-webkit-scrollbar-thumb {
+  background: #6366f1;
+  border-radius: 10px;
+}
+
+.employee-list::-webkit-scrollbar-thumb:hover {
+  background: #4f46e5;
+}
+
+.employee-list::-webkit-scrollbar-track {
+  background: #eee;
+}
+
+@media (max-width: 1024px) {
+  .employee-list {
+    grid-template-columns: repeat(2, 1fr);
+    row-gap: 40px;
+    column-gap: 30px;
+    padding: 35px 25px 45px 25px;
+  }
+}
+
+@media (max-width: 640px) {
+  .employee-list {
+    grid-template-columns: 1fr;
+    row-gap: 36px;
+    padding: 30px 20px 40px 20px;
+  }
+}
